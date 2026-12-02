@@ -7,8 +7,9 @@ Agent-framework packages for the [Equibles](https://equibles.com) financial data
 | [langchain-equibles](langchain-equibles) | LangChain | `pip install langchain-equibles` |
 | [strands-equibles](strands-equibles) | Strands Agents | `pip install strands-equibles` |
 | [equibles-ai-sdk](equibles-ai-sdk) | Vercel AI SDK | `npm install equibles-ai-sdk` |
+| [equibles-mcp](equibles-mcp) | Any MCP client that launches a local command | `uvx equibles-mcp` |
 
-Each package wraps the same 14 read-only endpoints of the [REST API](https://equibles.com/docs/api), listed in [spec/tools.json](spec/tools.json). A free API key from [equibles.com/dashboard/apikeys](https://equibles.com/dashboard/apikeys) covers all of them.
+The three framework packages wrap the same 14 read-only endpoints of the [REST API](https://equibles.com/docs/api), listed in [spec/tools.json](spec/tools.json); `equibles-mcp` runs the full [MCP server](https://equibles.com/docs/mcp) as a local command. A free API key from [equibles.com/dashboard/apikeys](https://equibles.com/dashboard/apikeys) covers all of them.
 
 ## More from Equibles
 
