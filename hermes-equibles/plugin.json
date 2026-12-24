@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "equibles",
+  "version": "1.0.0",
+  "description": "Stock market data for research: quotes and prices, financial statements, SEC filings with line citations, earnings call transcripts, analyst estimates, 13F and insider ownership, short interest, options and screens, each figure dated and sourced.",
+  "author": { "name": "Equibles", "url": "https://equibles.com" },
+  "homepage": "https://equibles.com/mcp",
+  "repository": "https://github.com/equibles/equibles-integrations",
+  "license": "MIT",
+  "keywords": ["finance", "stocks", "market-data", "sec-filings", "earnings", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": { "equibles": { "trust": "untrusted" } }
+    }
+  }
+}

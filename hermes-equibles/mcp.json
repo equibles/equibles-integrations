@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "equibles": {
+      "type": "streamable-http",
+      "url": "https://mcp.equibles.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${EQUIBLES_API_KEY}"
+      }
+    }
+  }
+}
