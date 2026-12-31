@@ -63,7 +63,7 @@ const tools = {
 | `searchAllFilings` | The same search across every company, for questions like which companies mention a topic |
 | `readFilingLines` | A range of numbered lines from one filing or transcript, by the document id a search returned |
 | `listInvestorEvents` | Earnings calls (with whether a transcript exists), conferences, investor days and shareholder meetings |
-| `getEarningsCallTranscript` | A fiscal quarter's earnings call, speaker by speaker, paged |
+| `getEarningsCallTranscript` | A fiscal quarter's [earnings call transcript](https://equibles.com/earnings-call-transcript-api), speaker by speaker, paged |
 | `getInsiderTransactions` | Insider purchases, sales and awards from SEC Forms 4 and 5 |
 | `getInstitutionalHolders` | The largest 13F holders of a stock or ETF |
 | `getShortInterest` | FINRA short interest twice a month, with days to cover |

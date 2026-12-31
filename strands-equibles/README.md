@@ -55,7 +55,7 @@ agent = Agent(tools=[equibles_tool("search_company_filings")])
 | `search_all_filings` | The same search across every company, for questions like which companies mention a topic |
 | `read_filing_lines` | A range of numbered lines from one filing or transcript, by the document id a search returned |
 | `list_investor_events` | Earnings calls (with whether a transcript exists), conferences, investor days and shareholder meetings |
-| `get_earnings_call_transcript` | A fiscal quarter's earnings call, speaker by speaker, paged |
+| `get_earnings_call_transcript` | A fiscal quarter's [earnings call transcript](https://equibles.com/earnings-call-transcript-api), speaker by speaker, paged |
 | `get_insider_transactions` | Insider purchases, sales and awards from SEC Forms 4 and 5 |
 | `get_institutional_holders` | The largest 13F holders of a stock or ETF |
 | `get_short_interest` | FINRA short interest twice a month, with days to cover |
